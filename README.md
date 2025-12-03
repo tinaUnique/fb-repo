@@ -1,2 +1,5 @@
 # fb-repo
 I realized something powerful: when people try pull you into old emotional battles,it has nothing to do with you and everything to do with the script they’re still replaying from their own past.1`You hear shit like,“thats not going work out,do it this way, oh,and thats nothing special,” those words came from their own fears and projections 📽️📜🔄 
+There’s a calm that comes when you don’t let someone else’s insecurities become your identity. Just learned to pause, breathe, and watch the old emotions rise without letting them define you. “Your personal growth.” That’s healing. It’s the beginning of truly becoming your true self. ☺️😌
+Their failures are not yours. Their doubts are not yours, And their projection are not yours, moving forward — with awareness, with strength, and with a calmness that doesn’t come from avoiding the world, but from awakening in the middle of it. If someone wants to stay trapped in their shadow, that’s their journey. Just make sure you choose your light. 💡🪙💲💷
+“The reflection of people’s unprocessed pass experiences of the fears and limitations they placed on themselves.” 🤷🏾‍♀️🤔📡
